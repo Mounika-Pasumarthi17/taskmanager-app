@@ -1,0 +1,47 @@
+.calendar-container {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.fc-toolbar-title {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #4e73df;
+}
+
+.fc .fc-daygrid-event {
+  border-radius: 6px;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.event-completed {
+  background-color: #28a745 !important;
+}
+
+.event-inprogress {
+  background-color: #ffc107 !important;
+  color: #000 !important;
+}
+
+.event-pending {
+  background-color: #6c757d !important;
+}
+
+.fc-button {
+  background-color: #4e73df;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.fc-button:hover {
+  background-color: #224abe;
+}

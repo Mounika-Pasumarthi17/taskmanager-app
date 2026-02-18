@@ -1,0 +1,55 @@
+.task-list {
+  max-width: 600px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.task-list h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.task-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-actions button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.task-actions button:first-child {
+  background: #17a2b8;
+  color: white;
+}
+
+.task-actions button:first-child:hover {
+  background: #117a8b;
+}
+
+.task-actions button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+.task-actions button:last-child:hover {
+  background: #c82333;
+}

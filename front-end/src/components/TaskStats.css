@@ -1,0 +1,55 @@
+.task-stats-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* exactly 2 columns */
+  gap: 20px;
+  justify-items: center;
+  margin-bottom: 30px;
+
+}
+.task-stats-container{
+  margin-top: 70px;
+   width: 750px;
+}
+
+/* Optional: make it responsive for small screens */
+@media (max-width: 500px) {
+  .task-stats-container {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+  }
+}
+
+.stat-card {
+  width: 250px;
+  padding: 25px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+   margin-right: 50px;
+   margin-bottom: 50px;
+}
+
+.stat-card h5 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Different colors for each card */
+.total { background: linear-gradient(135deg, #667eea, #764ba2); }
+.completed { background: linear-gradient(135deg, #43e97b, #10926b); }
+.pending { background: linear-gradient(135deg, #f7971e, #ffd200); color: #333; }
+.in-progress { background: linear-gradient(135deg, #f953c6, #b91d73); }
+
+/* Hover effect */
+.stat-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
